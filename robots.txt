@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seomagicianph07-design.github.io/the-arrow-house-resi-77944/sitemap.xml
